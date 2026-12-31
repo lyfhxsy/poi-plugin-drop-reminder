@@ -1,0 +1,20 @@
+{
+  "name": "poi-plugin-drop-reminder",
+  "version": "0.1.0",
+  "main": "index.js",
+  "description": "根据舰娘百科常规图稀有掉落与母港持有情况提醒缺船",
+  "poiPlugin": {
+    "title": "捞船提醒",
+    "icon": "fa/anchor",
+    "priority": 54,
+    "description": "根据舰娘百科常规图稀有掉落与母港持有情况提醒缺船"
+  },
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "files": [
+    "core.js",
+    "index.js",
+    "README.md"
+  ]
+}
